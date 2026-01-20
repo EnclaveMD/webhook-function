@@ -1,0 +1,10 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+    "AZURE_COMMUNICATION_CONNECTION_STRING": "endpoint=https://your-communication-service.communication.azure.com/;accesskey=your-access-key",
+    "AZURE_COMMUNICATION_SENDER_EMAIL": "DoNotReply@azurecomm.net"
+  }
+}

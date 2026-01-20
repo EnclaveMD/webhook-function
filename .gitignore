@@ -1,0 +1,35 @@
+# Azure Functions
+.azure/
+local.settings.json
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+
+.env
+.python_packages/
+
+# Backup files with secrets
+function-app-settings-backup.json
+*.backup.json

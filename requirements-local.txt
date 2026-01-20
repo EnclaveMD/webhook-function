@@ -1,0 +1,10 @@
+# Minimal requirements for local testing
+# This excludes transitive dependencies that require compilation
+# Azure will handle full dependency installation during remote build
+
+azure-functions
+azure-communication-email
+
+# Note: azure-functions-worker is not needed for local testing
+# grpcio and grpcio-tools are transitive dependencies that will be
+# installed by Azure during remote build
